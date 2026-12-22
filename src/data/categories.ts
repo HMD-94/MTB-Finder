@@ -1,13 +1,19 @@
 import { BudgetPreset, CategoryInfo } from '../types/mtb';
+import heroAlpineMtb from '../assets/images/hero_alpine_mtb_1797876968205.jpg';
+import bikeXcRace from '../assets/images/bike_xc_race_1797876968808.jpg';
+import bikeTrailForest from '../assets/images/bike_trail_forest_1797876969542.jpg';
+import bikeEnduroCarbon from '../assets/images/bike_enduro_carbon_1797876967380.jpg';
+import bikeDownhillDh from '../assets/images/bike_downhill_dh_1797876969717.jpg';
+import bikeEbikeVttae from '../assets/images/bike_ebike_vttae_1797876969111.jpg';
 
-export const HERO_IMAGE = '/src/assets/images/hero_alpine_mtb_1797876968205.jpg';
+export const HERO_IMAGE = heroAlpineMtb;
 
 export const BIKE_IMAGES = {
-  xc: '/src/assets/images/bike_xc_race_1797876968808.jpg',
-  trail: '/src/assets/images/bike_trail_forest_1797876969542.jpg',
-  enduro: '/src/assets/images/bike_enduro_carbon_1797876967380.jpg',
-  dh: '/src/assets/images/bike_downhill_dh_1797876969717.jpg',
-  vttae: '/src/assets/images/bike_ebike_vttae_1797876969111.jpg',
+  xc: bikeXcRace,
+  trail: bikeTrailForest,
+  enduro: bikeEnduroCarbon,
+  dh: bikeDownhillDh,
+  vttae: bikeEbikeVttae,
 };
 
 export const CATEGORIES: CategoryInfo[] = [
