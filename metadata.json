@@ -1,0 +1,6 @@
+{
+  "name": "MTB Finder",
+  "description": "Trouve et compare le VTT qui correspond à ton budget, tes marques préférées et ta pratique.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
